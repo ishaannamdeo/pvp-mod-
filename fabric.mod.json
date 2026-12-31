@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "edgepvp",
+  "version": "1.0.0",
+  "name": "EdgePvP",
+  "description": "PvP HUD: keystrokes, CPS, FPS, ping, armor, potions, toggle sprint.",
+  "environment": "client",
+  "entrypoints": { "client": ["edgepvp.EdgePvP"] },
+  "depends": { "minecraft": "1.21.1", "fabricloader": ">=0.16.0", "fabric-api": "*", "java": ">=21" }
+}
